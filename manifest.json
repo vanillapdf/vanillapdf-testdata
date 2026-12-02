@@ -428,6 +428,14 @@
       "source": "vanillapdf internal",
       "sha256": "ef5577ac512b80c7d0daccf7ed68cd4d76ed66cd4002f07b33c9853763e856ed"
     },
+    "corpus/custom/xref_recovery_reentry.pdf": {
+      "type": "pdf",
+      "status": "valid",
+      "license": "internal",
+      "source": "vanillapdf internal",
+      "sha256": "af8d2664803d4ce2d892aba38127262ec5257a61e312af741ae2271eb8221e17",
+      "note": "Two pairs of swapped cross-reference entries: objects 1 and 2, and the object stream 3 and object 4. Resolving the catalog starts the xref recovery in File::GetIndirectObjectInternal, which loads every entry. Loading the compressed object 5 loads object stream 3, whose swapped entry starts the recovery again. The nested recovery cleared and rebuilt the xref table that the outer recovery was still iterating, which was a heap use-after-free. Regression fixture for iterating a copy of the entries."
+    },
     "corpus/custom/xref_stream_wide_generation.pdf": {
       "type": "pdf",
       "status": "valid",
