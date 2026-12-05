@@ -351,6 +351,14 @@
       "sha256": "eeb47ea21a06308681cf3f64c3e02f67affc362faf383ea53ac1a515f7eaeaa2",
       "note": "Page tree root in one object stream and its only page in another, so /Kids points forward across the streams and /Parent points back. A healthy document, kept as the guard against the object stream cycle detection rejecting legitimate cross-stream references."
     },
+    "corpus/custom/objstm_indirect_stream_length.pdf": {
+      "type": "pdf",
+      "status": "valid",
+      "license": "internal",
+      "source": "vanillapdf internal",
+      "sha256": "3d3584c43788f0c5a4a3ceb72ebc2038e4877c8c828f8379e857fca0ee27accb",
+      "note": "64 content streams whose /Length integers are stored in 16 object streams. Some stream data contains the text 'endstream'. See also: https://github.com/vanillapdf/vanillapdf/issues/697 and https://github.com/vanillapdf/vanillapdf/issues/698"
+    },
     "corpus/custom/objstm_mutual_containment.pdf": {
       "type": "pdf",
       "status": "valid",
