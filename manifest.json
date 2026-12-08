@@ -436,6 +436,14 @@
       "source": "vanillapdf internal",
       "sha256": "ef5577ac512b80c7d0daccf7ed68cd4d76ed66cd4002f07b33c9853763e856ed"
     },
+    "corpus/custom/xref_recovery_missing_endobj.pdf": {
+      "type": "pdf",
+      "status": "valid",
+      "license": "internal",
+      "source": "vanillapdf internal",
+      "sha256": "fc4cc5952f197245b821b9e32bcc850ab1d55dc7af1bb30c00bf82fa959343aa",
+      "note": "minimalist.pdf without the endobj of the catalog, and with startxref pointing past the end of the file, so the objects are found by scanning the file. The scan shall not take the number of the next object (the page tree) as the missing endobj."
+    },
     "corpus/custom/xref_recovery_reentry.pdf": {
       "type": "pdf",
       "status": "valid",
